@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 60% 6%;
+    --foreground: 0 0% 95%;
+    --card: 220 40% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 40% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 199 93% 60%;
+    --primary-foreground: 220 60% 6%;
+    --secondary: 267 70% 62%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 220 30% 15%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 145 100% 50%;
+    --accent-foreground: 220 60% 6%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 199 93% 60%;
+    --chart-1: 199 93% 60%;
+    --chart-2: 267 70% 62%;
+    --chart-3: 145 100% 50%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+    --sidebar-background: 220 40% 8%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 199 93% 60%;
+    --sidebar-primary-foreground: 220 60% 6%;
+    --sidebar-accent: 220 30% 15%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 199 93% 60%;
+
+    --font-inter: 'Inter', sans-serif;
+    --font-space: 'Space Grotesk', sans-serif;
+
+    --cyan: #38bdf8;
+    --electric-blue: #38bdf8;
+    --violet: #9b5de5;
+    --green: #00ff87;
+    --dark-bg: #0a0f1e;
+  }
+
+  .dark {
+    --background: 220 60% 6%;
+    --foreground: 0 0% 95%;
+    --card: 220 40% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 40% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 199 93% 60%;
+    --primary-foreground: 220 60% 6%;
+    --secondary: 267 70% 62%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 220 30% 15%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 145 100% 50%;
+    --accent-foreground: 220 60% 6%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 199 93% 60%;
+    --chart-1: 199 93% 60%;
+    --chart-2: 267 70% 62%;
+    --chart-3: 145 100% 50%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --sidebar-background: 220 40% 8%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 199 93% 60%;
+    --sidebar-primary-foreground: 220 60% 6%;
+    --sidebar-accent: 220 30% 15%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 199 93% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-inter);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1e;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a2040;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3060;
+}
